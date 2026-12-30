@@ -1,0 +1,515 @@
+main {
+    display: flex;
+    min-height: 100vh;
+    overflow: hidden;
+    position: relative;
+    flex-direction: row; /*Ensure horizontal alignment*/
+    background: url('/Capstone/Image/Penang.avif') no-repeat center center/cover;
+    animation: fadeIn 0.8s ease-in-out; /* Add animation */
+    padding-bottom: 30px;
+}
+
+body {
+    padding-top: 0;
+}
+
+/* fade-in animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* New Login Form Styles */
+.login-box {
+  width: 1000px;
+  max-width: 95vw;
+  margin: 150px auto 40px auto; /* top, horizontal, bottom */
+  padding: 40px;
+  background: rgba(0, 0, 0, 0.9);
+  box-sizing: border-box;
+  box-shadow: 0 15px 25px rgba(0,0,0,.6);
+  border-radius: 10px;
+}
+
+.login-box p:first-child {
+  margin: 0 0 30px;
+  padding: 0;
+  color: #fff;
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  letter-spacing: 5px;
+}
+
+.login-box .user-box {
+  position: relative;
+}
+
+.login-box .user-box input {
+  width: 100%;
+  padding: 10px 0;
+  font-size: 16px;
+  color: #fff;
+  margin-bottom: 30px;
+  border: none;
+  border-bottom: 1px solid #fff;
+  outline: none;
+  background: transparent;
+}
+
+.login-box .user-box label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 10px 0;
+  font-size: 16px;
+  color: #fff;
+  pointer-events: none;
+  transition: .5s;
+}
+
+.login-box .user-box input:focus ~ label,
+.login-box .user-box input:valid ~ label {
+  top: -20px;
+  left: 0;
+  color: #fff;
+  font-size: 12px;
+}
+
+/* Button Styles */
+.login-btn {
+  position: relative;
+  display: block;
+  margin: 20px auto 20px auto; /* Center horizontally */
+  padding: 12px 250px;
+  font-weight: bold;
+  color: #000000;
+  background-color: #ffffff;
+  font-size: 16px;
+  text-decoration: none;
+  text-transform: uppercase;
+  text-align: center;
+  overflow: hidden;
+  transition: .5s;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  letter-spacing: 4px;
+}
+
+.login-btn:hover {
+  background: #7eeaee;
+  color: #272727;
+  border-radius: 5px;
+}
+
+.login-box span {
+  position: absolute;
+  display: block;
+}
+
+.login-box span:nth-child(1) {
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #395B64);
+  animation: btn-anim1 1.5s linear infinite;
+}
+
+@keyframes btn-anim1 {
+  0% {
+    left: -100%;
+  }
+
+  50%,100% {
+    left: 100%;
+  }
+}
+
+.login-box a span:nth-child(2) {
+  top: -100%;
+  right: 0;
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(180deg, transparent, #395B64);
+  animation: btn-anim2 1.5s linear infinite;
+  animation-delay: .375s
+}
+
+@keyframes btn-anim2 {
+  0% {
+    top: -100%;
+  }
+
+  50%,100% {
+    top: 100%;
+  }
+}
+
+.login-box a span:nth-child(3) {
+  bottom: 0;
+  right: -100%;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(270deg, transparent, #395B64);
+  animation: btn-anim3 1.5s linear infinite;
+  animation-delay: .75s
+}
+
+@keyframes btn-anim3 {
+  0% {
+    right: -100%;
+  }
+
+  50%,100% {
+    right: 100%;
+  }
+}
+
+.login-box a span:nth-child(4) {
+  bottom: -100%;
+  left: 0;
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(360deg, transparent, #395B64);
+  animation: btn-anim4 1.5s linear infinite;
+  animation-delay: 1.125s
+}
+
+@keyframes btn-anim4 {
+  0% {
+    bottom: -100%;
+  }
+
+  50%,100% {
+    bottom: 100%;
+  }
+}
+
+/* Itinery */
+.login-box p:last-child {
+  color: black;
+  font-size: 14px;
+}
+
+.login-box p:last-child:hover {
+  background: #7eeaee;
+  color: #272727;
+  border-radius: 5px;
+}
+
+.add-button {
+  border: 1px solid white; 
+  border-radius: 5px; 
+  display: inline-block; 
+  padding: 10px 20px; 
+  height: 45px; 
+  background-color: white;
+}
+
+.add-button:hover {
+    background: #7eeaee;
+  color: #272727;
+  border-radius: 5px;
+  transition: cubic-bezier(0.165, 0.84, 0.44, 1) 0.3s;
+  transform: scale(0.95);
+}
+
+.login-box h4 {
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  margin-top: 10px;
+}
+
+.login-box a.a2 {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 5px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+}
+
+.login-box a.a2:hover {
+  background: transparent;
+  color: #A5C9CA;
+  border-radius: 5px;
+}
+
+.terms {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.terms label{
+  color: #ffffff;
+  font-size: 13px;
+  position: absolute;
+  margin-left: 25px;
+}
+
+/* Style for the Language dropdown */
+#language {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.8);
+  border: 1px solid #fff;
+  border-radius: 5px;
+  outline: none;
+  margin-bottom: 20px;
+  appearance: none; /* Remove default browser styles */
+  cursor: pointer;
+}
+
+#language option {
+  background: #000;
+  color: #fff;
+}
+
+#language:focus {
+  border-color: #7eeaee;
+  box-shadow: 0 0 5px #7eeaee;
+}
+
+.forget-password a{
+  color: #A5C9CA;
+  text-decoration: none;
+  font-size: 1px;
+}
+
+.hide-placeholder {
+  color: #fff;
+}
+
+#preview-box {
+    width: 100%;           /* ✅ fluid width */
+    max-width: 922px;      /* ✅ max for large screens */
+    /* width: 922px; */
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 10px;
+    box-sizing: border-box;
+    position: relative;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+  }
+
+  #scroll-container {
+    width: 100%;           /* ✅ fluid */
+    max-width: 922px;      /* ✅ match preview box */
+    /* max-width: 922px; */
+    overflow-x: auto;
+    padding: 10px 0;
+    border-radius: 8px;
+  }
+
+  #result {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 10px;
+    box-sizing: border-box;
+    width: max-content;
+  }
+
+  .thumbnail {
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border: 1px solid white;
+    border-radius: 5px;
+    flex: 0 0 auto;
+  }
+
+  .image-wrapper {
+    position: relative;
+  }
+
+  .delete-checkbox {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    display: none;
+  }
+
+  .control-btn {
+    position: absolute;
+    top: 5px;
+    font-size: 18px;
+    background: #444;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+    z-index: 1;
+  }
+
+  #add-btn {
+    right: 40px;
+  }
+
+  #delete-btn {
+    right: 5px;
+  }
+
+/* Images Upload part */
+input#file-upload-button {
+  background-color: violet;
+}
+
+#confirm-delete {
+  margin-top: 10px;
+  background: rgb(214, 47, 47);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  display: none;
+  cursor: pointer;
+  letter-spacing: 1.5px;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+#confirm-delete:hover {
+  background: rgb(212, 171, 101);
+  transition: cubic-bezier(0.23, 1, 0.320, 1) 0.4s;
+  transform: scale(0.95);
+}
+
+/* Image Upload */
+.file-upload-box {
+  position: relative;
+  width: 100%;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+input[type="file"]#files {
+  display: none;
+}
+
+.custom-file-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 28px;
+  background: #fff;
+  color: #2a5298;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  letter-spacing: 1px;
+  border: 2px solid #2a5298;
+  box-shadow: 0 2px 8px #0001;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+  position: relative;
+  margin-top: 30px;
+}
+
+.custom-file-label::before {
+  content: "📁";
+  font-size: 1.2em;
+  margin-right: 8px;
+}
+
+.custom-file-label:hover {
+  background: #2a5298;
+  color: #fff;
+  border-color: #1e3c72;
+}
+
+.custom-file-label:active {
+  background: #1e3c72;
+  color: #fff;
+  border-color: #1e3c72;
+}
+
+/* Delete Itinery BTN */
+.delete-itinerary-btn {
+  background: #d62f2f;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 20px;
+  position: relative;
+  top: -35px;
+}
+
+.delete-itinerary-btn:hover {
+  background: #ff4d4d;
+  transition: cubic-bezier(0.23, 1, 0.320, 1) 0.4s;
+  transform: scale(0.95);
+}
+
+.itinery-box {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.button-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.submit-box {
+  flex: 1;
+  text-align: center;
+}
+
+.title-box{
+  display:flex; 
+  gap: 20px;
+}
+
+@media (max-width: 880px) {
+  .button-row {
+    justify-content: space-between; 
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .submit-box {
+    flex: 1;           
+    text-align: center;   
+  }
+
+  .login-btn {
+    display: inline-block; 
+    margin: 0 auto;       
+    padding: 12px 20px;   
+    width: 100%;         
+  }
+
+  .add-button {
+    flex: 0 0 auto;  
+    text-align: right;
+  }
+
+  .title-box{
+    flex-direction: column;
+  }
+}

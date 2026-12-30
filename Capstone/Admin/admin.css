@@ -1,0 +1,72 @@
+/* body, body * {
+  font-family: "segoe ui", arial, sans-serif;
+} */
+
+/* manageUser */
+.manageUser, .manageTrip, .manageAttraction {
+  font-size: 17px;
+    margin: 20px auto;
+    display: flex;
+    align-items: center; /* Center items vertically */
+    border: 1px solid #cccccc52; /* Add border */
+    height: 220px; 
+    width: 85%; 
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    line-height: 2.2;
+    font-family: "Times New Roman", Times, serif !important;
+    }
+
+    .manageUser {
+        background-color: #d1e7f855;
+      }
+    
+    .manageTrip {
+        background-color: #17b86216;
+      }
+    
+    .manageAttraction {
+        background-color: #9652c417;
+      }
+    
+
+    /* SVG Icons - Using inline SVG */
+    .icon-users {
+    color: #0e69e0;
+  }
+
+  .icon-trips {
+    color: #2ab46a;
+  }
+
+  .icon-attraction {
+    color: #8c0ee0;
+  }
+
+
+  .action-button {
+    /* Spacing */
+    padding: 6px 15px;
+    font-size: 15px;
+    /* Appearance */
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer; 
+    transition: all 0.5s;
+  }
+
+/* CSS Added */
+  .action-button:hover {
+    background-color: #0a3dc9;
+  }
+
+  .port1 {
+    margin-left: 10px;
+  }
+
+  .port1 b {
+    font-size: 19px;
+  }

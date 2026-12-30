@@ -1,0 +1,311 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6; 
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column; 
+    min-height: 100vh; 
+}
+
+main {
+    flex-grow: 1; 
+    padding: 50px;
+    margin-top: 25px;
+    display: flex;
+    justify-content: center; 
+    align-items: flex-start; 
+}
+
+/* Container for the form */
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 600px; 
+    width: 100%; 
+    box-sizing: border-box; 
+    margin-top: 150px; 
+    margin-bottom: 50px; 
+}
+
+h1 {
+    text-align: center;
+    color: #0056b3; 
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; 
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #555;
+    display: block; 
+}
+
+input[type="text"],
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+    box-sizing: border-box; 
+    -webkit-appearance: none; 
+    -moz-appearance: none;
+    appearance: none;
+    background-color: #fcfcfc;
+}
+
+select {
+    background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292%22%20height%3D%22292%22%3E%3Cpath%20fill%3D%22%23000000%22%20d%3D%22M287%2C150c-0.1%2C-0.3%2C-0.2%2C-0.6%2C-0.5%2C-0.9L150.5%2C10.5c-4.4%2C-4.4%2C-11.4%2C-4.4%2C-15.8%2C0c-4.4%2C4.4%2C-4.4%2C11.4%2C0%2C15.8L262.2%2C150L134.7%2C272.2c-4.4%2C4.4%2C-4.4%2C11.4%2C0%2C15.8c4.4%2C4.4%2C11.4%2C4.4%2C15.8%2C0L287%2C150z%22%2F%3E%3C%2Fsvg%3E'); /* Custom arrow for select */
+    background-repeat: no-repeat;
+    background-position: right 12px top 50%;
+    background-size: 10px auto;
+    padding-right: 30px; 
+}
+
+
+input[type="text"]:focus,
+select:focus {
+    border-color: #007bff; 
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+}
+
+/* Pax Selector Section */
+.pax-selector {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    margin-top: 10px;
+}
+
+.pax-selector > label {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.1em;
+    color: #333;
+}
+
+.pax-group {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    margin-bottom: 15px;
+    padding: 10px 0;
+    border-bottom: 1px dashed #eee;
+}
+
+.pax-group:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.pax-group > span:first-of-type { 
+    flex-grow: 1; 
+    flex-shrink: 1; 
+    flex-basis: 50%; 
+    min-width: 100px; 
+    padding-right: 10px; 
+    white-space: normal; 
+    text-align: left; 
+}
+
+.pax-controls {
+    display: flex; 
+    align-items: center; 
+    flex-shrink: 0; 
+    gap: 10px; 
+}
+
+
+.pax-group button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    font-size: 1.2em;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s ease;
+}
+
+.pax-group button:hover {
+    background-color: #0056b3;
+}
+
+.pax-group #adults-count,
+.pax-group #children-count,
+.pax-group #elderly-count {
+    min-width: 30px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.1em;
+    display: inline-block; 
+    vertical-align: middle;
+}
+
+
+/* Generate Itinerary Button */
+button[type="submit"] {
+    background-color: #28a745; /* Green for submit button */
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+    margin-top: 20px; /* Space above the button */
+    width: 100%;
+}
+
+button[type="submit"]:hover {
+    background-color: #218838;
+    transform: translateY(-2px);
+}
+
+button[type="submit"]:active {
+    transform: translateY(0);
+}
+
+/* Additional Styling for Date Picker */
+.flatpickr-day.selected,
+.flatpickr-day.inRange {
+  background-color: #007bff !important;
+  color: white !important;
+}
+
+.flatpickr-day.selected {
+  background-color: #0056b3 !important;
+}
+
+.flatpickr-day.inRange {
+  background-color: #cce5ff !important;
+}
+
+/* Loading Overlay */
+#loadingOverlay {
+    position: fixed; /* Stays in place regardless of scrolling */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Semi-transparent black background */
+    display: flex; /* Use flexbox for centering content */
+    flex-direction: column;
+    justify-content: center; /* Center vertically */
+    align-items: center; /* Center horizontally */
+    z-index: 9999; /* Ensure it's on top of everything */
+    color: white;
+    font-size: 1.5em;
+    text-align: center;
+    visibility: hidden; /* Hidden by default */
+    opacity: 0; /* Fully transparent by default */
+    transition: visibility 0s, opacity 0.3s ease-in-out; /* Smooth fade-in/out */
+}
+
+#loadingOverlay.visible {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Spinner Animation */
+.spinner {
+    border: 8px solid rgba(255, 255, 255, 0.3); /* Light grey border */
+    border-top: 8px solid #fff; /* White border for the top part */
+    border-radius: 50%; /* Makes it a circle */
+    width: 60px;
+    height: 60px;
+    animation: spin 1s linear infinite; /* Spin animation */
+    margin-bottom: 20px; /* Space between spinner and text */
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+
+@media (max-width: 768px) {
+    .container {
+        margin-top: 100px;
+        margin-bottom: 20px;
+        padding: 20px;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    h1 {
+        font-size: 1.8em;
+    }
+
+    button[type="submit"] {
+        padding: 12px 20px;
+        font-size: 1.1em;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        margin-top: 100px;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 1.5em;
+    }
+
+    .pax-group {
+        flex-direction: column;
+        align-items: flex-start; 
+        gap: 10px; 
+        margin-bottom: 15px;
+    }
+
+    .pax-group > span:first-of-type {
+        width: 100%; 
+        text-align: left;
+        margin-bottom: 0;
+        flex-basis: auto;
+        flex-grow: 0;
+        max-width: none;
+        white-space: normal; 
+        display: block; 
+    }
+
+    .pax-controls {
+        width: 100%; 
+        justify-content: center; 
+        gap: 15px; 
+    }
+
+    .pax-group button {
+        width: 40px; 
+        height: 40px;
+        font-size: 1.3em;
+    }
+
+    .pax-group #adults-count,
+    .pax-group #children-count,
+    .pax-group #elderly-count {
+        min-width: 40px; 
+        font-size: 1.2em;
+        margin: 0; 
+    }
+}

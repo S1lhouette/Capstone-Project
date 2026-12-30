@@ -1,0 +1,584 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 80vh; 
+    justify-content: flex-start; 
+    background: url('/Capstone/Image/Penang.avif') no-repeat center center/cover;
+    animation: fadeIn 0.3s ease-in-out;
+    padding-top: 120px; 
+    padding-bottom: 40px; 
+    font-family: "Josefin Slab", serif;
+}
+
+body {
+    padding-top: 0;
+}
+
+/* fade-in animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* New Login Form Styles */
+.login-box {
+  width: 550px;
+  padding: 40px;
+  background: rgba(0,0,0,.9);
+  box-sizing: border-box;
+  box-shadow: 0 15px 25px rgba(0,0,0,.6);
+  border-radius: 10px;
+  margin: 40px auto; /* Add vertical space and center horizontally */
+}
+
+.login-box p:first-child {
+  margin: 0 0 30px;
+  padding: 0;
+  color: #fff;
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  letter-spacing: 5px;
+}
+
+.login-box .user-box {
+  position: relative;
+  margin-bottom: 8px;
+}
+
+.login-box .user-box input {
+  width: 100%;
+  padding: 7px 0;
+  font-size: 16px;
+  color: #fff;
+  margin-bottom: 25px;
+  border: none;
+  border-bottom: 1px solid #fff;
+  outline: none;
+  background: transparent;
+}
+
+.login-box .user-box label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 10px 0;
+  font-size: 16px;
+  color: #fff;
+  pointer-events: none;
+  transition: 0.5s;
+}
+
+/* Button Styles */
+.login-btn {
+  position: relative;
+  display: inline-block;
+  font-weight: bold;
+  color: #000000;
+  background-color: #ffffff;
+  font-size: 16px;
+  text-decoration: none;
+  text-transform: uppercase;
+  overflow: hidden;
+  transition: 0.5s;
+  margin-top: 12px;
+  margin-bottom: 15px;
+  letter-spacing: 4px;
+  border-radius: 5px;
+  width: 100%;
+  height: 50px;
+}
+
+.login-btn:hover {
+  background: #7eeaee;
+  color: #272727;
+  border-radius: 5px;
+}
+
+.login-box span {
+  position: absolute;
+  display: block;
+}
+
+.login-box p:last-child {
+  color: #aaa;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.login-box a.a2 {
+  color: #7eeaee;
+  text-decoration: none;
+  margin-left: 5px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+}
+
+.login-box a.a2:hover {
+  background: transparent;
+  color: #2587c8;
+  text-decoration: underline;
+  border-radius: 5px;
+}
+
+.terms {
+  display: flex;
+  align-items: center;
+}
+
+.terms label{
+  color: #ffffff;
+  font-size: 13px;
+  position: absolute;
+  margin-left: 25px;
+}
+
+/* Style for the Language dropdown */
+#language {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.8);
+  border: 1px solid #fff;
+  border-radius: 5px;
+  outline: none;
+  margin-bottom: 20px;
+  appearance: none; /* Remove default browser styles */
+  cursor: pointer;
+}
+
+#language option {
+  background: #000;
+  color: #fff;
+}
+
+#language:focus {
+  border-color: #7eeaee;
+  box-shadow: 0 0 5px #7eeaee;
+}
+
+.forget-password a{
+  color: #7eeaee;
+  text-decoration: none;
+  font-size: 14px;
+  letter-spacing: 1.2px;
+  font-weight: 500;
+}
+
+.forget-password a:hover {
+  color: #2587c8;
+  text-decoration: underline;
+}
+
+    /* Tour Guide Form */
+    .language-checkbox label {
+        color: #fff;
+        font-size: 14px;
+        margin-left: 10px;
+    }
+
+/* Deliver Tour At */
+select {
+    width: 100%;
+    padding: 10px 0;
+    font-size: 16px;
+    color: #fff;
+    border: none;
+    border-bottom: 1px solid #fff;
+    outline: none;
+    background: transparent;
+    margin-bottom: 30px;
+    cursor: pointer;
+}
+
+select option {
+    background-color: #131f2e;
+    color: #fff;
+    padding: 10px;
+}
+
+/* Style the select arrow */
+select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url('data:image/svg+xml;utf8,<svg fill="%23ffffff" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 0 top 5px;
+    padding-right: 30px;
+}
+
+/* Certificate */
+.custom-file-upload {
+    position: relative;
+    margin-bottom: 40px;
+}
+    
+.custom-file-label {
+    display: block;
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+    
+.certificate-note {
+    display: block;
+    font-size: 12px;
+    color: #ccc;
+    font-style: italic;
+}
+    
+.file-selected {
+    color: #7eeaee !important;
+    font-weight: 500;
+}
+
+/* File upload button styling */
+.file-upload-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: rgba(126, 234, 238, 0.2);
+    color: #7eeaee;
+    border: 1px solid rgba(126, 234, 238, 0.5);
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    flex-grow: 1;
+}
+
+.file-upload-btn:hover {
+    background: rgba(126, 234, 238, 0.3);
+}
+
+.file-upload-btn.file-selected {
+    background: rgba(126, 234, 238, 0.4);
+}
+
+.file-upload-btn input[type="file"] {
+    display: none;
+}
+
+/* Change file button */
+.change-file-btn {
+    padding: 10px 15px;
+    background: transparent;
+    color: #7eeaee;
+    border: 1px solid #7eeaee;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.change-file-btn:hover {
+    background: rgba(126, 234, 238, 0.1);
+}
+
+.change-icon {
+    margin-right: 5px;
+    font-size: 16px;
+}
+
+.file-upload-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.file-name-display {
+    margin-top: 5px;
+    margin-bottom: 10px;
+    color: #7eeaee;
+    height: 20px;
+}
+
+/* Custom Checkbox Styling */
+#language-checkbox input[type="checkbox"],
+#location-checkbox input[type="checkbox"] {
+    opacity: 0;
+    position: absolute;
+    height: 18px;
+    width: 18px;
+    z-index: 2; 
+    margin: 0;
+    cursor: pointer;
+}
+
+#language-checkbox label,
+#location-checkbox label {
+    position: relative;
+    padding-left: 30px;
+    cursor: pointer;
+    display: inline-block;
+    margin-bottom: 8px;
+    user-select: none;
+}
+
+#language-checkbox label::before,
+#location-checkbox label::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 18px;
+    height: 18px;
+    border: 1px solid rgba(126, 234, 238, 0.7);
+    background-color: transparent;
+    border-radius: 3px;
+    transition: all 0.2s ease;
+    z-index: 1;
+}
+
+#language-checkbox input[type="checkbox"]:checked + label::before,
+#location-checkbox input[type="checkbox"]:checked + label::before {
+    background-color: rgba(126, 234, 238, 0.2);
+    border-color: #7eeaee;
+}
+
+#language-checkbox input[type="checkbox"]:checked + label::after,
+#location-checkbox input[type="checkbox"]:checked + label::after {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 3px;
+    width: 6px;
+    height: 11px;
+    border: solid #7eeaee;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+    z-index: 1;
+}
+
+#language-checkbox input[type="checkbox"]:focus + label::before,
+#location-checkbox input[type="checkbox"]:focus + label::before,
+.terms input[type="checkbox"]:focus + label::before {
+    box-shadow: 0 0 0 3px rgba(126, 234, 238, 0.3);
+}
+
+#language-checkbox label:hover::before,
+#location-checkbox label:hover::before,
+.terms label:hover::before {
+    border-color: #7eeaee;
+}
+
+/* Fix for terms checkbox label position */
+.terms {
+  display: block;
+  position: relative;
+  color: #fff;
+  left: -25px;
+}
+
+.terms input[type="checkbox"] {
+  opacity: 0;
+  position: absolute;
+  height: 18px;
+  width: 18px;
+  z-index: 2;
+  margin: 0;
+  cursor: pointer;
+}
+
+.terms label {
+  position: relative;
+  padding-left: 30px;
+  cursor: pointer;
+  display: inline-block;
+  user-select: none;
+  font-size: 13px;
+  color: #ffffff;
+}
+
+.terms label::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 18px;
+  height: 18px;
+  border: 1px solid rgba(126, 234, 238, 0.7);
+  background-color: transparent;
+  border-radius: 3px;
+  transition: all 0.2s ease;
+  z-index: 1;
+}
+
+.terms input[type="checkbox"]:checked + label::before {
+  background-color: rgba(126, 234, 238, 0.2);
+  border-color: #7eeaee;
+}
+
+.terms input[type="checkbox"]:checked + label::after {
+  content: '';
+  position: absolute;
+  left: 6px;
+  top: 3px;
+  width: 6px;
+  height: 11px;
+  border: solid #7eeaee;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  z-index: 1;
+}
+
+.terms input[type="checkbox"]:focus + label::before {
+  box-shadow: 0 0 0 3px rgba(126, 234, 238, 0.3);
+}
+
+.terms label:hover::before {
+  border-color: #7eeaee;
+}
+
+.country-code-dropdown {
+  width: 40%;
+  height: 35px;
+  margin-right: 10px; 
+  margin-top: 35px; 
+  padding: 5px; 
+  border-radius: 5px; 
+  border: 1px solid #ccc;
+}
+
+.country-code-dropdown option {
+  font-size: 18px;
+  padding: 10px;  
+  width: 150px;
+}
+
+/* Remove autofill blue background */
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+    transition: background-color 5000s ease-in-out 0s;
+    -webkit-text-fill-color: #fff !important;
+    box-shadow: 0 0 0px 1000px transparent inset;
+}
+
+/* Two-column layout for locations with responsiveness */
+#location-checkbox .checkbox-columns {
+    columns: 2;
+    column-gap: 20px;
+}
+
+#phone {
+    position: relative;
+    top: 30px;
+}
+
+#contact-number-error {
+    color: red;
+    font-size: 14px;
+    margin-top: 18px; /* Increase this value to move the text lower */
+    margin-left: 0;
+}
+
+@media (max-width: 768px) {
+  .login-box {
+    width: 90%;
+    max-width: 400px;
+    padding: 30px 20px;
+    margin: 20px auto;
+  }
+  
+  .login-box p:first-child {
+    font-size: 1.5rem;
+  }
+  
+  main {
+    padding-top: 80px;
+    padding-bottom: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-box {
+    width: 95%;
+    padding: 25px 15px;
+  }
+  
+  .login-btn {
+    font-size: 14px;
+    letter-spacing: 2px;
+    height: 45px;
+  }
+  
+  .login-box .user-box input {
+    font-size: 14px;
+  }
+  
+  .login-box .user-box label {
+    font-size: 14px;
+  }
+  
+  .login-box p:first-child {
+    font-size: 1.3rem;
+    letter-spacing: 3px;
+  }
+  
+  /* Adjust toggle password position */
+  .toggle-password {
+    top: 15px !important;
+    font-size: 12px !important;
+  }
+  
+  /* For smaller mobiles */
+  .forget-password a,
+  .login-box a.a2 {
+    font-size: 13px;
+  }
+  
+  .terms label {
+    font-size: 12px;
+  }
+}
+
+/* Responsive styles for Tour Guide Form */
+@media (max-width: 768px) {
+  #language-checkbox {
+    margin-bottom: 10px;
+  }
+  
+  .language-checkbox label {
+    font-size: 13px;
+  }
+  
+  .file-upload-container {
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .change-file-btn {
+    width: 100%;
+    margin-top: 5px;
+  }
+  
+  select {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+    #location-checkbox .checkbox-columns {
+        columns: 1;
+    }
+}

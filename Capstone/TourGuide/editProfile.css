@@ -1,0 +1,329 @@
+/* General Page Styles */
+body {
+  background-color: #E7F6F2;
+  color: #2C3333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Profile Container */
+.profile-container {
+  max-width: 800px;
+  margin: 120px auto 2rem auto;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(44, 51, 51, 0.1);
+}
+
+/* Form Layout */
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Input Group */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+}
+
+.input-group label {
+  font-weight: 600;
+  color: #2C3333;
+  margin-bottom: 0.3rem;
+  font-size: 1rem;
+}
+
+.input-group input,
+.input-group textarea {
+  padding: 0.6rem;
+  border: 1px solid #A5C9CA;
+  border-radius: 5px;
+  background-color: #E7F6F2;
+  color: #2C3333;
+  width: 100%;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+  outline: none;
+  border-color: #395B64;
+  background-color: #ffffff;
+}
+
+/* Password & Change Password Alignment */
+.input-group.password-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.password-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.password-row input {
+  flex: 1;
+  padding: 0.6rem;
+  border: 1px solid #A5C9CA;
+  border-radius: 5px;
+  background-color: #E7F6F2;
+  color: #2C3333;
+}
+
+.password-row input:focus {
+  outline: none;
+  border-color: #395B64;
+  background-color: #ffffff;
+}
+
+.change-password-button {
+  padding: 0.5rem 0.8rem;
+  background-color: #395B64;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  white-space: nowrap;
+  font-size: 0.85rem;
+  height: fit-content;
+}
+
+.change-password-button:hover {
+  background-color: #2C3333;
+}
+
+/* Profile Picture Section */
+.profile-picture {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.edit-profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 15px;
+  object-fit: cover;
+  border: 3px solid #395B64;
+}
+
+/* Button Group for Profile Actions (Upload/Remove) */
+.button-group-profile {
+  display: flex;
+  flex-direction: column; /* Stack buttons vertically */
+  gap: 10px; /* Space between buttons */
+  margin-top: 15px; /* Space above the button group */
+  align-items: center; /* Center buttons horizontally within their container */
+}
+
+/* Upload Button */
+#upload-pic {
+  display: none;
+}
+
+.upload-button {
+  display: inline-block;
+  padding: 0.5rem 1rem; /* Matched padding for consistency */
+  background-color: #395B64;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 0.9rem; /* Matched font size for consistency */
+}
+
+.upload-button:hover {
+  background-color: #2C3333;
+}
+
+/* Remove Photo Button */
+.remove-photo-button {
+  background-color: #dc3545; 
+  color: white;
+  padding: 0.5rem 1rem; 
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+
+.remove-photo-button:hover {
+  background-color: #c82333;
+}
+
+
+/* General Buttons (Save, Delete, Change Password) */
+.save-button,
+.delete-button {
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 1rem;
+}
+
+/* Save Button Style */
+.save-button {
+  background-color: #395B64;
+  color: #ffffff;
+}
+
+.save-button:hover {
+  background-color: #2C3333;
+}
+
+/* Delete Button Style */
+.delete-button {
+  background-color: #E63946;
+  color: #ffffff;
+  display: block;
+  margin: 2rem auto 0 auto;
+  width: fit-content;
+}
+
+.delete-button:hover {
+  background-color: #B22222;
+}
+
+/* Divider */
+hr {
+  margin: 2rem 0;
+  border: none;
+  border-top: 1px solid #A5C9CA;
+}
+
+/* Checkbox Groups */
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-top: 0.5rem;
+}
+
+/* Two Column Layout for Tour Locations */
+.checkbox-group.two-columns {
+  display: flex;
+  gap: 2rem;
+  flex-direction: row; /* This makes columns side by side */
+}
+
+.checkbox-group.two-columns .column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+/* Checkbox Item Styling */
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.checkbox-item label {
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #395B64;
+  margin: 0;
+}
+
+.checkbox-item input[type="checkbox"] {
+  accent-color: #395B64;
+  width: 1.1rem;
+  height: 1.1rem;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+/* Messages */
+.message {
+  padding: 0.8rem;
+  border-radius: 5px;
+  margin: 1rem 0;
+  text-align: center;
+}
+
+.message.success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.message.error {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* Textarea */
+textarea {
+  resize: vertical;
+  min-height: 100px;
+  padding: 0.8rem;
+}
+
+/* Exceeds File Size Limit */
+.error-message {
+  color: red;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Country Code Dropdown */
+.country-code-dropdown {
+  width: 32%;
+  height: 45px;
+  margin-right: 10px; 
+  padding: 5px; 
+  border-radius: 5px; 
+  border: 1px solid #ccc;
+}
+
+.country-code-dropdown option {
+  font-size: 14px;
+  padding: 10px;  
+  width: 50px;
+}
+
+@media (max-width: 500px) {
+  .profile-container {
+    margin: 80px auto 1rem auto;
+    padding: 1.5rem;
+  }
+
+  .input-group input,
+  .input-group textarea,
+  .password-row input {
+    width: 100%;
+  }
+
+  .upload-button,
+  .remove-photo-button,
+  .save-button,
+  .delete-button {
+    width: 100%;
+    text-align: center;
+  }
+
+  .country-code-dropdown option {
+    font-size: 10px; 
+  }
+}
